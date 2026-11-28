@@ -1,0 +1,118 @@
+{
+  "tests": 20,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "ActivePeopleTest",
+      "tests": 10,
+      "testsuite": [
+        {
+          "name": "DefaultConstructorKeepsInvariant",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 5
+        },
+        {
+          "name": "InitConstructorNormalizesBadValues",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 14
+        },
+        {
+          "name": "CopyConstructorCopiesFieldsAndCreatesNewId",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 22
+        },
+        {
+          "name": "AssignmentCopiesFieldsButKeepsId",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 32
+        },
+        {
+          "name": "SelfAssignmentKeepsValues",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 46
+        },
+        {
+          "name": "SettersNormalizeInvariant",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 60
+        },
+        {
+          "name": "GettersReturnValidValues",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 73
+        },
+        {
+          "name": "ArrayInitializedToZeroAndNormalized",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 166
+        },
+        {
+          "name": "CopyConstructorDeepCopiesArray",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 183
+        },
+        {
+          "name": "AssignmentDeepCopiesArray",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 194
+        }
+      ]
+    },
+    {
+      "name": "MonsterTest",
+      "tests": 10,
+      "testsuite": [
+        {
+          "name": "DefaultConstructorKeepsInvariant",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 91
+        },
+        {
+          "name": "InitConstructorNormalizesBadValues",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 98
+        },
+        {
+          "name": "CopyConstructorCopiesAllFields",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 105
+        },
+        {
+          "name": "AssignmentCopiesAllFields",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 114
+        },
+        {
+          "name": "SelfAssignmentKeepsValues",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 125
+        },
+        {
+          "name": "SettersNormalizeInvariant",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 137
+        },
+        {
+          "name": "GettersReturnValidValues",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 151
+        },
+        {
+          "name": "ArrayInitializedToZeroAndNormalized",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 206
+        },
+        {
+          "name": "CopyConstructorDeepCopiesArray",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 223
+        },
+        {
+          "name": "AssignmentDeepCopiesArray",
+          "file": "\/home\/vihan\/Projects\/NSU\/nsuOOP\/sem6\/tests\/test_main.cpp",
+          "line": 234
+        }
+      ]
+    }
+  ]
+}

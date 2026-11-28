@@ -1,0 +1,585 @@
+Start testing: Nov 27 23:29 +07
+----------------------------------------------------------
+1/20 Testing: ActivePeopleTest.DefaultConstructorKeepsInvariant
+1/20 Test: ActivePeopleTest.DefaultConstructorKeepsInvariant
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=ActivePeopleTest.DefaultConstructorKeepsInvariant" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"ActivePeopleTest.DefaultConstructorKeepsInvariant" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ActivePeopleTest.DefaultConstructorKeepsInvariant
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivePeopleTest
+[ RUN      ] ActivePeopleTest.DefaultConstructorKeepsInvariant
+Active_people default constructor
+[       OK ] ActivePeopleTest.DefaultConstructorKeepsInvariant (0 ms)
+[----------] 1 test from ActivePeopleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ActivePeopleTest.DefaultConstructorKeepsInvariant" end time: Nov 27 23:29 +07
+"ActivePeopleTest.DefaultConstructorKeepsInvariant" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/20 Testing: ActivePeopleTest.InitConstructorNormalizesBadValues
+2/20 Test: ActivePeopleTest.InitConstructorNormalizesBadValues
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=ActivePeopleTest.InitConstructorNormalizesBadValues" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"ActivePeopleTest.InitConstructorNormalizesBadValues" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ActivePeopleTest.InitConstructorNormalizesBadValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivePeopleTest
+[ RUN      ] ActivePeopleTest.InitConstructorNormalizesBadValues
+Active_people initialization constructor
+[       OK ] ActivePeopleTest.InitConstructorNormalizesBadValues (0 ms)
+[----------] 1 test from ActivePeopleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ActivePeopleTest.InitConstructorNormalizesBadValues" end time: Nov 27 23:29 +07
+"ActivePeopleTest.InitConstructorNormalizesBadValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/20 Testing: ActivePeopleTest.CopyConstructorCopiesFieldsAndCreatesNewId
+3/20 Test: ActivePeopleTest.CopyConstructorCopiesFieldsAndCreatesNewId
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=ActivePeopleTest.CopyConstructorCopiesFieldsAndCreatesNewId" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"ActivePeopleTest.CopyConstructorCopiesFieldsAndCreatesNewId" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ActivePeopleTest.CopyConstructorCopiesFieldsAndCreatesNewId
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivePeopleTest
+[ RUN      ] ActivePeopleTest.CopyConstructorCopiesFieldsAndCreatesNewId
+Active_people initialization constructor
+Active_people copy constructor
+[       OK ] ActivePeopleTest.CopyConstructorCopiesFieldsAndCreatesNewId (0 ms)
+[----------] 1 test from ActivePeopleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ActivePeopleTest.CopyConstructorCopiesFieldsAndCreatesNewId" end time: Nov 27 23:29 +07
+"ActivePeopleTest.CopyConstructorCopiesFieldsAndCreatesNewId" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/20 Testing: ActivePeopleTest.AssignmentCopiesFieldsButKeepsId
+4/20 Test: ActivePeopleTest.AssignmentCopiesFieldsButKeepsId
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=ActivePeopleTest.AssignmentCopiesFieldsButKeepsId" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"ActivePeopleTest.AssignmentCopiesFieldsButKeepsId" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ActivePeopleTest.AssignmentCopiesFieldsButKeepsId
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivePeopleTest
+[ RUN      ] ActivePeopleTest.AssignmentCopiesFieldsButKeepsId
+Active_people initialization constructor
+Active_people default constructor
+Active_people assignment operator
+[       OK ] ActivePeopleTest.AssignmentCopiesFieldsButKeepsId (0 ms)
+[----------] 1 test from ActivePeopleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ActivePeopleTest.AssignmentCopiesFieldsButKeepsId" end time: Nov 27 23:29 +07
+"ActivePeopleTest.AssignmentCopiesFieldsButKeepsId" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/20 Testing: ActivePeopleTest.SelfAssignmentKeepsValues
+5/20 Test: ActivePeopleTest.SelfAssignmentKeepsValues
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=ActivePeopleTest.SelfAssignmentKeepsValues" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"ActivePeopleTest.SelfAssignmentKeepsValues" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ActivePeopleTest.SelfAssignmentKeepsValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivePeopleTest
+[ RUN      ] ActivePeopleTest.SelfAssignmentKeepsValues
+Active_people initialization constructor
+Active_people assignment operator
+[       OK ] ActivePeopleTest.SelfAssignmentKeepsValues (0 ms)
+[----------] 1 test from ActivePeopleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ActivePeopleTest.SelfAssignmentKeepsValues" end time: Nov 27 23:29 +07
+"ActivePeopleTest.SelfAssignmentKeepsValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/20 Testing: ActivePeopleTest.SettersNormalizeInvariant
+6/20 Test: ActivePeopleTest.SettersNormalizeInvariant
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=ActivePeopleTest.SettersNormalizeInvariant" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"ActivePeopleTest.SettersNormalizeInvariant" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ActivePeopleTest.SettersNormalizeInvariant
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivePeopleTest
+[ RUN      ] ActivePeopleTest.SettersNormalizeInvariant
+Active_people initialization constructor
+[       OK ] ActivePeopleTest.SettersNormalizeInvariant (0 ms)
+[----------] 1 test from ActivePeopleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ActivePeopleTest.SettersNormalizeInvariant" end time: Nov 27 23:29 +07
+"ActivePeopleTest.SettersNormalizeInvariant" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/20 Testing: ActivePeopleTest.GettersReturnValidValues
+7/20 Test: ActivePeopleTest.GettersReturnValidValues
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=ActivePeopleTest.GettersReturnValidValues" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"ActivePeopleTest.GettersReturnValidValues" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ActivePeopleTest.GettersReturnValidValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivePeopleTest
+[ RUN      ] ActivePeopleTest.GettersReturnValidValues
+Active_people initialization constructor
+[       OK ] ActivePeopleTest.GettersReturnValidValues (0 ms)
+[----------] 1 test from ActivePeopleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ActivePeopleTest.GettersReturnValidValues" end time: Nov 27 23:29 +07
+"ActivePeopleTest.GettersReturnValidValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/20 Testing: ActivePeopleTest.ArrayInitializedToZeroAndNormalized
+8/20 Test: ActivePeopleTest.ArrayInitializedToZeroAndNormalized
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=ActivePeopleTest.ArrayInitializedToZeroAndNormalized" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"ActivePeopleTest.ArrayInitializedToZeroAndNormalized" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ActivePeopleTest.ArrayInitializedToZeroAndNormalized
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivePeopleTest
+[ RUN      ] ActivePeopleTest.ArrayInitializedToZeroAndNormalized
+Active_people default constructor
+[       OK ] ActivePeopleTest.ArrayInitializedToZeroAndNormalized (0 ms)
+[----------] 1 test from ActivePeopleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ActivePeopleTest.ArrayInitializedToZeroAndNormalized" end time: Nov 27 23:29 +07
+"ActivePeopleTest.ArrayInitializedToZeroAndNormalized" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/20 Testing: ActivePeopleTest.CopyConstructorDeepCopiesArray
+9/20 Test: ActivePeopleTest.CopyConstructorDeepCopiesArray
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=ActivePeopleTest.CopyConstructorDeepCopiesArray" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"ActivePeopleTest.CopyConstructorDeepCopiesArray" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ActivePeopleTest.CopyConstructorDeepCopiesArray
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivePeopleTest
+[ RUN      ] ActivePeopleTest.CopyConstructorDeepCopiesArray
+Active_people initialization constructor
+Active_people copy constructor
+[       OK ] ActivePeopleTest.CopyConstructorDeepCopiesArray (0 ms)
+[----------] 1 test from ActivePeopleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ActivePeopleTest.CopyConstructorDeepCopiesArray" end time: Nov 27 23:29 +07
+"ActivePeopleTest.CopyConstructorDeepCopiesArray" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/20 Testing: ActivePeopleTest.AssignmentDeepCopiesArray
+10/20 Test: ActivePeopleTest.AssignmentDeepCopiesArray
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=ActivePeopleTest.AssignmentDeepCopiesArray" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"ActivePeopleTest.AssignmentDeepCopiesArray" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ActivePeopleTest.AssignmentDeepCopiesArray
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActivePeopleTest
+[ RUN      ] ActivePeopleTest.AssignmentDeepCopiesArray
+Active_people initialization constructor
+Active_people default constructor
+Active_people assignment operator
+[       OK ] ActivePeopleTest.AssignmentDeepCopiesArray (0 ms)
+[----------] 1 test from ActivePeopleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ActivePeopleTest.AssignmentDeepCopiesArray" end time: Nov 27 23:29 +07
+"ActivePeopleTest.AssignmentDeepCopiesArray" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/20 Testing: MonsterTest.DefaultConstructorKeepsInvariant
+11/20 Test: MonsterTest.DefaultConstructorKeepsInvariant
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=MonsterTest.DefaultConstructorKeepsInvariant" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"MonsterTest.DefaultConstructorKeepsInvariant" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.DefaultConstructorKeepsInvariant
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.DefaultConstructorKeepsInvariant
+Monster default constructor
+[       OK ] MonsterTest.DefaultConstructorKeepsInvariant (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.DefaultConstructorKeepsInvariant" end time: Nov 27 23:29 +07
+"MonsterTest.DefaultConstructorKeepsInvariant" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/20 Testing: MonsterTest.InitConstructorNormalizesBadValues
+12/20 Test: MonsterTest.InitConstructorNormalizesBadValues
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=MonsterTest.InitConstructorNormalizesBadValues" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"MonsterTest.InitConstructorNormalizesBadValues" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.InitConstructorNormalizesBadValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.InitConstructorNormalizesBadValues
+Monster initialization constructor
+Monster has been spawned in Mir Monsters
+[       OK ] MonsterTest.InitConstructorNormalizesBadValues (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.InitConstructorNormalizesBadValues" end time: Nov 27 23:29 +07
+"MonsterTest.InitConstructorNormalizesBadValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/20 Testing: MonsterTest.CopyConstructorCopiesAllFields
+13/20 Test: MonsterTest.CopyConstructorCopiesAllFields
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=MonsterTest.CopyConstructorCopiesAllFields" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"MonsterTest.CopyConstructorCopiesAllFields" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.CopyConstructorCopiesAllFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.CopyConstructorCopiesAllFields
+Monster initialization constructor
+Monster has been spawned in Mir Monsters
+Monster copy constructor
+[       OK ] MonsterTest.CopyConstructorCopiesAllFields (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.CopyConstructorCopiesAllFields" end time: Nov 27 23:29 +07
+"MonsterTest.CopyConstructorCopiesAllFields" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/20 Testing: MonsterTest.AssignmentCopiesAllFields
+14/20 Test: MonsterTest.AssignmentCopiesAllFields
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=MonsterTest.AssignmentCopiesAllFields" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"MonsterTest.AssignmentCopiesAllFields" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.AssignmentCopiesAllFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.AssignmentCopiesAllFields
+Monster initialization constructor
+Monster has been spawned in Mir Monsters
+Monster default constructor
+Monster assignment operator
+[       OK ] MonsterTest.AssignmentCopiesAllFields (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.AssignmentCopiesAllFields" end time: Nov 27 23:29 +07
+"MonsterTest.AssignmentCopiesAllFields" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/20 Testing: MonsterTest.SelfAssignmentKeepsValues
+15/20 Test: MonsterTest.SelfAssignmentKeepsValues
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=MonsterTest.SelfAssignmentKeepsValues" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"MonsterTest.SelfAssignmentKeepsValues" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.SelfAssignmentKeepsValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.SelfAssignmentKeepsValues
+Monster initialization constructor
+Monster has been spawned in Mir Monsters
+Monster assignment operator
+[       OK ] MonsterTest.SelfAssignmentKeepsValues (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.SelfAssignmentKeepsValues" end time: Nov 27 23:29 +07
+"MonsterTest.SelfAssignmentKeepsValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/20 Testing: MonsterTest.SettersNormalizeInvariant
+16/20 Test: MonsterTest.SettersNormalizeInvariant
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=MonsterTest.SettersNormalizeInvariant" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"MonsterTest.SettersNormalizeInvariant" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.SettersNormalizeInvariant
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.SettersNormalizeInvariant
+Monster initialization constructor
+Monster has been spawned in Mir Monsters
+[       OK ] MonsterTest.SettersNormalizeInvariant (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.SettersNormalizeInvariant" end time: Nov 27 23:29 +07
+"MonsterTest.SettersNormalizeInvariant" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/20 Testing: MonsterTest.GettersReturnValidValues
+17/20 Test: MonsterTest.GettersReturnValidValues
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=MonsterTest.GettersReturnValidValues" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"MonsterTest.GettersReturnValidValues" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.GettersReturnValidValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.GettersReturnValidValues
+Monster initialization constructor
+Monster has been spawned in Mir Monsters
+[       OK ] MonsterTest.GettersReturnValidValues (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.GettersReturnValidValues" end time: Nov 27 23:29 +07
+"MonsterTest.GettersReturnValidValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/20 Testing: MonsterTest.ArrayInitializedToZeroAndNormalized
+18/20 Test: MonsterTest.ArrayInitializedToZeroAndNormalized
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=MonsterTest.ArrayInitializedToZeroAndNormalized" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"MonsterTest.ArrayInitializedToZeroAndNormalized" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.ArrayInitializedToZeroAndNormalized
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.ArrayInitializedToZeroAndNormalized
+Monster default constructor
+[       OK ] MonsterTest.ArrayInitializedToZeroAndNormalized (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.ArrayInitializedToZeroAndNormalized" end time: Nov 27 23:29 +07
+"MonsterTest.ArrayInitializedToZeroAndNormalized" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/20 Testing: MonsterTest.CopyConstructorDeepCopiesArray
+19/20 Test: MonsterTest.CopyConstructorDeepCopiesArray
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=MonsterTest.CopyConstructorDeepCopiesArray" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"MonsterTest.CopyConstructorDeepCopiesArray" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.CopyConstructorDeepCopiesArray
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.CopyConstructorDeepCopiesArray
+Monster initialization constructor
+Monster has been spawned in Mir Monsters
+Monster copy constructor
+[       OK ] MonsterTest.CopyConstructorDeepCopiesArray (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.CopyConstructorDeepCopiesArray" end time: Nov 27 23:29 +07
+"MonsterTest.CopyConstructorDeepCopiesArray" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/20 Testing: MonsterTest.AssignmentDeepCopiesArray
+20/20 Test: MonsterTest.AssignmentDeepCopiesArray
+Command: "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests" "--gtest_filter=MonsterTest.AssignmentDeepCopiesArray" "--gtest_also_run_disabled_tests"
+Directory: /home/vihan/Projects/NSU/nsuOOP/sem6/build/tests
+"MonsterTest.AssignmentDeepCopiesArray" start time: Nov 27 23:29 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/vihan/Projects/NSU/nsuOOP/sem5/.fetchcache/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.AssignmentDeepCopiesArray
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.AssignmentDeepCopiesArray
+Monster initialization constructor
+Monster has been spawned in Mir Monsters
+Monster default constructor
+Monster assignment operator
+[       OK ] MonsterTest.AssignmentDeepCopiesArray (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.AssignmentDeepCopiesArray" end time: Nov 27 23:29 +07
+"MonsterTest.AssignmentDeepCopiesArray" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 27 23:29 +07

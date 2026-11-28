@@ -1,61 +1,26 @@
+#include "active_people.h"
+#include "monster.h"
 #include <iostream>
-#include <string>
-
-class Active_people{
-private:
-	int next_id;
-	int id;
-
-	std::string name;
-	std::string rarity;
-	int age;
-	int health;
-public:
-	Active_people() {
-		id = ++next_id;
-		name = "NoName";
-		health = 100;
-		std::cout << "default constructor\n";
-	}
-	Active_people(std::string name_, int age_) {
-		id = ++next_id;
-		name = name_;
-		age = age_;
-		health = 100;
-	}
-	Active_people(const Active_people& p) {
-		std::cout << "copy constructor\b";
-		id = ++next_id;
-	}
-};
-
-class Monster{
-private:
-	std::string name;
-	float V;
-	short rating;
-public:
-	Monster(std::string name_, float V_) {
-		name = name_;
-		V = V_;
-		std::cout << "init constructor\nMonster has been spawned in Mir Monsters\n";
-	}
-	void stats() {
-		std::cout << "Name: " << name << "\nV: " << std::to_string(V);
-	}
-};
-
-int Active_people::next_id = 0;
 
 int main() {
-	Active_people ivan;
-	Active_people Leha("Lesha", 19);
-	Active_people Vitya(Leha);
+  std::cout << "copy constructor: new object from existing\n";
+  Active_people Leha("Lesha", 19, "rare", 90);
+  Active_people Vitya(Leha);
 
-	Monster pipline_punsh{ "PipeLine Punch", 0.5 };
-	Monster pipline_punsh_IIR{ pipline_punsh };
+  std::cout << "assignment operator: existing object gets new values\n";
+  Active_people ivan;
+  ivan = Leha;
 
-	pipline_punsh_IIR.stats();
+  std::cout << "original id=" << Leha.getId() << ", copy id=" << Vitya.getId()
+            << ", assigned id=" << ivan.getId() << "\n";
 
-	return 0;
+  std::cout << "same for Monster\n";
+  Monster pipline_punsh{"PipeLine Punch", 0.5f, 10};
+  Monster pipline_punsh_IIR{pipline_punsh};
+  Monster empty;
+  empty = pipline_punsh_IIR;
+
+  pipline_punsh_IIR.stats();
+
+  return 0;
 }

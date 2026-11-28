@@ -1,0 +1,21 @@
+ActivePeopleTest.DefaultConstructorKeepsInvariant 2 0.00230985
+ActivePeopleTest.InitConstructorNormalizesBadValues 2 0.00263053
+ActivePeopleTest.CopyConstructorCopiesFieldsAndCreatesNewId 2 0.00318839
+ActivePeopleTest.AssignmentCopiesFieldsButKeepsId 2 0.00232283
+ActivePeopleTest.SelfAssignmentKeepsValues 2 0.00199501
+ActivePeopleTest.SettersNormalizeInvariant 2 0.00185898
+ActivePeopleTest.GettersReturnValidValues 2 0.00176883
+MonsterTest.DefaultConstructorKeepsInvariant 2 0.00157314
+MonsterTest.InitConstructorNormalizesBadValues 2 0.00170648
+MonsterTest.CopyConstructorCopiesAllFields 2 0.00157754
+MonsterTest.AssignmentCopiesAllFields 2 0.00157263
+MonsterTest.SelfAssignmentKeepsValues 2 0.00204395
+MonsterTest.SettersNormalizeInvariant 2 0.00266307
+MonsterTest.GettersReturnValidValues 2 0.00210861
+ActivePeopleTest.ArrayInitializedToZeroAndNormalized 1 0.00381045
+ActivePeopleTest.CopyConstructorDeepCopiesArray 1 0.00349431
+ActivePeopleTest.AssignmentDeepCopiesArray 1 0.00330151
+MonsterTest.ArrayInitializedToZeroAndNormalized 1 0.00389796
+MonsterTest.CopyConstructorDeepCopiesArray 1 0.00369836
+MonsterTest.AssignmentDeepCopiesArray 1 0.0043778
+---

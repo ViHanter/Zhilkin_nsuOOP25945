@@ -7,6 +7,8 @@ namespace Hypo {
     T hypotenuse(const T& a, const T& b) {
         return static_cast<T>(std::sqrt(a * a + b * b));
     }
+    extern template int hypotenuse<int>(const int&, const int&);
+    extern template double hypotenuse<double>(const double&, const double&);
 }
 
 namespace Mod_Hypo {
@@ -23,4 +25,6 @@ namespace Mod_Hypo {
         }
         return static_cast<T>(base + extra(gen));
     }
+    extern template int hypotenuse<int>(const int&, const int&);
+    extern template double hypotenuse<double>(const double&, const double&);
 }
