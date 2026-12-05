@@ -1,6 +1,10 @@
 cmake_minimum_required(VERSION 3.14)
 project(Task5_5 VERSION 1.0.0 LANGUAGES CXX)
 
+if(POLICY CMP0135)
+  cmake_policy(SET CMP0135 NEW)
+endif()
+
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
