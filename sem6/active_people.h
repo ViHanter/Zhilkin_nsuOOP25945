@@ -41,20 +41,20 @@ private:
 	}
 
 public:
-	Active_people()
-		: id(++next_id), name("NoName"), rarity("common"), age(0), health(100), scores(new int[scores_count]{}) {
+	Active_people(): 
+		id(++next_id), name("NoName"), rarity("common"), age(0), health(100), scores(new int[scores_count]{}) {
 		std::cout << "Active_people default constructor\n";
 		normalize();
 	}
 
-	Active_people(const std::string& name_, int age_, const std::string& rarity_ = "common", int health_ = 100)
-		: id(++next_id), name(name_), rarity(rarity_), age(age_), health(health_), scores(new int[scores_count]{}) {
+	Active_people(const std::string& name_, int age_, const std::string& rarity_ = "common", int health_ = 100): 
+		id(++next_id), name(name_), rarity(rarity_), age(age_), health(health_), scores(new int[scores_count]{}) {
 		std::cout << "Active_people initialization constructor\n";
 		normalize();
 	}
 
-	Active_people(const Active_people& p)
-		: id(++next_id), name(p.name), rarity(p.rarity), age(p.age), health(p.health), scores(new int[scores_count]) {
+	Active_people(const Active_people& p): 
+		id(++next_id), name(p.name), rarity(p.rarity), age(p.age), health(p.health), scores(new int[scores_count]) {
 		for (std::size_t i = 0; i < scores_count; ++i) {
 			scores[i] = p.scores[i];
 		}

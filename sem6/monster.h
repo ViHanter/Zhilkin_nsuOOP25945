@@ -35,20 +35,20 @@ private:
 	}
 
 public:
-	Monster()
-		: name("Unknown"), V(0.0f), rating(0), scores(new int[scores_count]{}) {
+	Monster(): 
+		name("Unknown"), V(0.0f), rating(0), scores(new int[scores_count]{}) {
 		std::cout << "Monster default constructor\n";
 		normalize();
 	}
 
-	Monster(const std::string& name_, float V_, short rating_ = 0)
-		: name(name_), V(V_), rating(rating_), scores(new int[scores_count]{}) {
+	Monster(const std::string& name_, float V_, short rating_ = 0): 
+		name(name_), V(V_), rating(rating_), scores(new int[scores_count]{}) {
 		std::cout << "Monster initialization constructor\nMonster has been spawned in Mir Monsters\n";
 		normalize();
 	}
 
-	Monster(const Monster& m)
-		: name(m.name), V(m.V), rating(m.rating), scores(new int[scores_count]) {
+	Monster(const Monster& m):
+		name(m.name), V(m.V), rating(m.rating), scores(new int[scores_count]) {
 		for (std::size_t i = 0; i < scores_count; ++i) {
 			scores[i] = m.scores[i];
 		}

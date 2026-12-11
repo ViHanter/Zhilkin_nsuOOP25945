@@ -1,5 +1,0 @@
-if(EXISTS "/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests_e3b0c442_tests.cmake")
-  include("/home/vihan/Projects/NSU/nsuOOP/sem6/build/tests/sem6_tests_e3b0c442_tests.cmake")
-else()
-  add_test(sem6_tests_NOT_BUILT sem6_tests_NOT_BUILT)
-endif()
