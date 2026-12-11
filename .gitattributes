@@ -1,0 +1,4 @@
+**/build/** linguist-vendored linguist-generated
+**/.vs/** linguist-vendored linguist-generated
+*.obj linguist-vendored
+*.exe linguist-vendored
